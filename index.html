@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="description" content="Patchwork Harvest: A timed 3D farm harvest across four crop fields." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='28'>🌽</text></svg>" />
+  <title>Patchwork Harvest</title>
+</head>
+<body>
+  <canvas id="game" aria-label="Patchwork Harvest play area"></canvas>
+  <div id="hud" hidden>
+    <span>Score <b id="score">0</b></span><span>Best <b id="best">0</b></span><span id="status"></span>
+    <button id="pause">Pause</button><button id="mute">Sound on</button>
+  </div>
+  
+  <section id="menu" class="panel">
+    <h1>Patchwork <em>Harvest</em></h1>
+    <p>Drive your little tractor over ripe crops. You get 20 seconds on each of four fields; clear a whole field for a time bonus.</p>
+    <button id="play">Start harvesting</button>
+    <p class="small">Arrows or WASD, or drag anywhere to steer. P pauses, M mutes.</p>
+  </section>
+  <section id="paused" class="panel" hidden><h2>Paused</h2><button id="resume">Resume</button></section>
+  <section id="over" class="panel" hidden>
+    <h2 id="over-title">Done</h2><p class="final" id="final">0</p><p id="summary"></p><button id="again">Play again</button>
+  </section>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

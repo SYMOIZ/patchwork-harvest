@@ -1,0 +1,5 @@
+{
+  "pilot": "window.__pilot=setInterval(()=>{const t=window.__game.info&&window.__game.info.target;if(!t)return;for(const [c,on] of [['ArrowLeft',t[0]<-0.2],['ArrowRight',t[0]>0.2],['ArrowUp',t[1]<-0.2],['ArrowDown',t[1]>0.2]])window.dispatchEvent(new KeyboardEvent(on?'keydown':'keyup',{code:c}))},40)",
+  "wait": 2500,
+  "check": "window.__game.score > 30"
+}

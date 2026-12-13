@@ -1,39 +1,32 @@
 # Patchwork Harvest
 
-A timed 3D farm harvest across four crop fields. It runs in the browser on desktop and phone.
+Collect every crop before time runs out. Later levels add rocks and give less time. It runs in the browser on desktop and phone.
 
 **Play it: https://patchwork-harvest.vercel.app**
 
-![Gameplay](screenshots/desktop-gameplay.png)
+![Patchwork Harvest gameplay](screenshots/desktop-play.png)
 
 ## Features
 
-- Four fields with their own crops: corn, potatoes, tomatoes, strawberries
-- Chain harvests without a pause for bigger points
-- Clear-field bonus for unused seconds
-- Pause, mute and a best score saved in your browser
+- 20 levels, each faster or harder, with 1 to 3 stars
+- Clearing a level moves you straight to the next one, announced by a banner at the top
+- Three colour themes: one free, two unlocked with stars
+- Level map, pause, sound setting; progress saved in your browser
 - Art and sound generated in code, with no asset downloads
 
-## How to play
+## Controls
 
-Drive your little tractor over ripe crops. You get 20 seconds on each of four fields; clear a whole field for a time bonus.
-
-| Action | Control |
-| --- | --- |
-| Drive | Arrows, WASD, or drag toward where you want to go |
-| Pause / mute | P or Esc / M, or the buttons |
+| Touch / mouse | Keyboard | Pause |
+| --- | --- | --- |
+| Hold where you want to drive | Arrows or WASD | P or Esc |
 
 ## Screenshots
 
-| Menu | End of game |
-| --- | --- |
-| ![Menu](screenshots/desktop-menu.png) | ![End of game](screenshots/desktop-game-over.png) |
+| Home | Level map | Playing | Level up |
+| --- | --- | --- | --- |
+| <img src="screenshots/phone-home.png" width="200" alt="Home"> | <img src="screenshots/phone-levels.png" width="200" alt="Level map"> | <img src="screenshots/phone-play.png" width="200" alt="Playing"> | <img src="screenshots/phone-levelup.png" width="200" alt="Level up banner"> |
 
-| Phone menu | Phone gameplay | Phone end of game |
-| --- | --- | --- |
-| <img src="screenshots/mobile-menu.png" width="240" alt="Menu on a phone-sized screen"> | <img src="screenshots/mobile-gameplay.png" width="240" alt="Gameplay on a phone-sized screen"> | <img src="screenshots/mobile-game-over.png" width="240" alt="End of game on a phone-sized screen"> |
-
-Images were captured from the production build running in Google Chrome; phone images use mobile emulation.
+Captured from the production build in Google Chrome.
 
 ## Technology
 
@@ -53,17 +46,18 @@ npm run dev
 ## Test, build and deploy
 
 ```bash
-npm test          # game rule tests
+npm test          # rules, and that all 20 levels can be won
 npm run build     # output in dist/
 npm run preview   # serve the build locally
 ```
 
-Optional browser test (Python, Playwright, Google Chrome): `python3 tests/smoke.py http://localhost:4173`
+The optional browser test needs Python, Playwright and Google Chrome:
+`python3 tests/smoke.py http://localhost:4173`
 
-Deployment: connected to Vercel with the Vite preset; every push to `main` publishes. No environment variables.
+Deployment: the repository is connected to Vercel with the Vite preset, so every push to `main` publishes. No environment variables are needed.
 
 ## Credits and license
 
 Developed by Syed Moiz Musharraf with AI assistance (Claude).
 
-Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+Copyright (c) 2026 Syed Moiz Musharraf. All rights reserved. See [LICENSE](LICENSE). Third-party software is listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
